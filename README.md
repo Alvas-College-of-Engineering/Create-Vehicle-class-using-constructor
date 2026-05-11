@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Vehicle Management System - GUI Project
 
 ## Objective
@@ -24,3 +25,7 @@ Create a Java-based Vehicle Management System using:
 
 ```bash
 javac Vehicle.java VehicleManagementGUI.java
+=======
+# Create-Vehicle-class-using-constructor
+Create Vehicle class using constructor
+>>>>>>> 2f1a27eda7f5b2f1b0494776b62017bcdd8a174a
