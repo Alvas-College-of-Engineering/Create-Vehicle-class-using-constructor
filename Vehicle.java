@@ -1,6 +1,5 @@
-// Vehicle class with parameterized constructor
-class Vehicle {
-    // Attributes
+public class Vehicle {
+
     int vehicleId;
     String model;
     String type;
@@ -14,12 +13,12 @@ class Vehicle {
         this.price = price;
     }
 
-    // Method to display vehicle details
-    void displayVehicleInfo() {
-        System.out.println("Vehicle ID   : " + vehicleId);
-        System.out.println("Model        : " + model);
-        System.out.println("Type         : " + type);
-        System.out.println("Price        : ₹" + price);
-        System.out.println("-----------------------------");
+    // Method to return vehicle details
+    public String getVehicleInfo() {
+
+        return "Vehicle ID : " + vehicleId +
+                "\nModel      : " + model +
+                "\nType       : " + type +
+                "\nPrice      : ₹" + price;
     }
 }
